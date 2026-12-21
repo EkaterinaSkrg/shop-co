@@ -1,0 +1,31 @@
+@use '../../styles/helpers' as *;
+
+.message {
+  padding-block: rem(30);
+  font-size: rem(30);
+}
+
+.title {
+  @include fluid-text(40, 32);
+
+  margin-top: fluid(24, 8);
+  margin-bottom: fluid(24, 20);
+}
+
+.body {
+  margin-bottom: fluid(80, 50);
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  align-items: start;
+  gap: rem(20);
+
+  @include tablet {
+    grid-template-columns: 1fr;
+  }
+}
+
+.items {
+  padding: fluid(20, 14) fluid(24, 14);
+  border: var(--border);
+  border-radius: rem(20);
+}

@@ -1,0 +1,88 @@
+@use '../../styles/helpers' as *;
+
+.catalog {
+  padding-top: fluid(24, 12);
+  padding-bottom: fluid(80, 50);
+  display: flex;
+  gap: rem(30);
+}
+
+.message {
+  padding-block: rem(30);
+  font-size: rem(30);
+}
+
+.title {
+  @include fluid-text(32, 24);
+}
+
+.header {
+  padding-bottom: rem(16);
+  display: flex;
+  justify-content: space-between;
+
+  @include tablet {
+    padding-bottom: rem(28);
+  }
+
+  @include mobile-s {
+    flex-direction: column;
+    gap: rem(20);
+  }
+}
+
+.controls {
+  display: flex;
+  gap: rem(15);
+}
+
+.sortSelect {
+  display: flex;
+  align-items: center;
+  gap: rem(6);
+}
+
+.sortLabel {
+  color: var(--color-black-60);
+}
+
+.sortOptions {
+  border: none;
+}
+
+.filterButton {
+  display: none;
+
+  @include tablet {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.dialogFilters {
+  position: static;
+  margin: 0;
+
+  &[open] {
+    display: contents;
+
+    @include tablet {
+      display: block;
+    }
+  }
+
+  @include tablet {
+    overflow-y: auto;
+    position: fixed;
+    inset: 0 auto 0 0;
+    margin: 0;
+    padding: 0;
+    border: none;
+
+    width: 85%;
+    max-width: 400px;
+    height: 100dvh;
+    max-height: none;
+  }
+}

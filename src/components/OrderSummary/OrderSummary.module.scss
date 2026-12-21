@@ -1,0 +1,99 @@
+@use '../../styles/helpers' as *;
+
+.summary {
+  padding: fluid(20, 14) fluid(24, 14);
+  border: var(--border);
+  border-radius: rem(20);
+  display: flex;
+  flex-direction: column;
+  gap: fluid(24, 20);
+}
+
+.title {
+  @include fluid-text(24, 20);
+
+  font-family: Satoshi, sans-serif;
+  font-weight: 700;
+}
+
+.totals {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: rem(20);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.label {
+  @include fluid-text(20, 16);
+  color: var(--color-black-60);
+}
+
+.value {
+  @include fluid-text(20, 16);
+
+  font-weight: 700;
+  margin: 0;
+}
+
+.valueDiscount {
+  color: var(--color-swatch-red);
+}
+
+.total {
+  padding-top: rem(20);
+  border-top: var(--border);
+}
+
+.labelTotal {
+  @include fluid-text(20, 16);
+}
+
+.valueTotal {
+  @include fluid-text(24, 20);
+
+  font-weight: 700;
+  margin: 0;
+}
+
+.formPromo {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: rem(12);
+}
+
+.inputPromo {
+  width: 100%;
+  min-width: 0;
+  padding: rem(15);
+  background-color: var(--color-background-muted);
+  border: none;
+  border-radius: rem(62);
+  font-size: rem(16);
+}
+
+.checkoutButton {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: rem(12);
+
+  &:disabled {
+    @include disabled;
+  }
+}
+
+.appliedCode {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+}
+
+.message {
+  grid-column: 1 / -1;
+}

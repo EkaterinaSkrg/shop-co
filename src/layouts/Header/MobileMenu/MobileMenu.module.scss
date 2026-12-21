@@ -1,0 +1,73 @@
+@use '../../../styles/helpers' as *;
+
+.dialog {
+  overflow-y: auto;
+  position: fixed;
+  inset: 0 auto 0 0;
+  margin: 0;
+  padding: 0;
+  border: none;
+
+  width: 85%;
+  max-width: 400px;
+  height: 100dvh;
+  max-height: none;
+}
+
+.panel {
+  min-height: 100%;
+  padding: 24px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: rem(30);
+}
+
+.innerTitle {
+  display: flex;
+  justify-content: space-between;
+}
+
+.close {
+  width: rem(30);
+  height: rem(30);
+}
+
+.menuList {
+  padding-bottom: rem(25);
+  border-bottom: var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: rem(20);
+}
+
+.menuItem {
+  font-size: rem(20);
+  font-weight: bold;
+}
+
+.menuLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: rem(16);
+  padding-block: rem(10);
+
+  &::after {
+    content: url('../../../assets/icons/arrow.svg');
+  }
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: rem(20);
+}
+
+.controlsItem {
+  display: flex;
+  align-items: center;
+  gap: rem(7);
+  font-size: rem(20);
+}

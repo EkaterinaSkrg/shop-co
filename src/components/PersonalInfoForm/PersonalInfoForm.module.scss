@@ -1,0 +1,78 @@
+@use '../../styles/helpers' as *;
+
+.wrapper {
+  border: var(--border);
+  border-radius: rem(24);
+  padding: fluid(18, 14) fluid(28, 20) fluid(28, 20);
+}
+
+.title {
+  @include fluid-text(32, 24);
+
+  font-family: Satoshi, sans-serif;
+  font-weight: 700;
+}
+
+.description {
+  @include fluid-text(20, 14);
+
+  padding-block: fluid(10, 6);
+  color: var(--color-black-60);
+}
+
+.form {
+  padding-block: fluid(15, 10);
+  border-bottom: var(--border);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: fluid(18, 10);
+
+  @include tablet {
+    grid-template-columns: 1fr;
+  }
+}
+
+.itemForm {
+  display: flex;
+  flex-direction: column;
+  gap: rem(4);
+}
+
+.descriptionForm {
+  font-weight: 600;
+}
+
+.input {
+  display: block;
+  background-color: var(--color-background-muted);
+  border: none;
+  border-radius: rem(20);
+  padding: rem(12);
+}
+
+.buttonForm {
+  max-width: rem(250);
+}
+
+.actions {
+  padding-top: fluid(15, 10);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.buttonsControls {
+  display: flex;
+  gap: fluid(14, 8);
+
+  > :last-child {
+    border-left: 1px solid var(--color-black);
+    padding-left: 16px;
+  }
+}
+
+.buttonAction {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}

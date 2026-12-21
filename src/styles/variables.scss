@@ -1,0 +1,64 @@
+@use './helpers' as *;
+
+:root {
+  // Основные цвета
+  --color-black: #000000;
+  --color-white: #ffffff;
+
+  // Текст, иконки, границы и полупрозрачные поверхности
+  --color-black-60: rgb(0 0 0 / 60%);
+  --color-black-50: rgb(0 0 0 / 50%);
+  --color-black-40: rgb(0 0 0 / 40%);
+  --color-black-30: rgb(0 0 0 / 30%);
+  --color-black-20: rgb(0 0 0 / 20%);
+  --color-black-10: rgb(0 0 0 / 10%);
+  --color-black-06: rgb(0 0 0 / 6%);
+  --color-white-06: rgb(255 255 255 / 6%);
+  --color-red-dark: #c7352a;
+
+  // Фоны: поля, кнопки выбора, карточки и главный баннер
+  --color-background-muted: #f0f0f0;
+  --color-background-product: #f0eeed;
+  --color-background-hero: #f2f0f1;
+  --color-background-product-warm: #f3f1ef;
+  --color-background-product-cool: #f4f1f4;
+  --color-background-discount: #fff1ef;
+
+  // Рейтинг, скидки и подтверждение отзыва
+  --color-rating: #ffc633;
+  --color-danger: #ff3333;
+  --color-danger-10: rgb(255 51 51 / 10%);
+  --color-success: #01ab31;
+
+  // Цвета товара на странице и в фильтрах каталога
+  --color-swatch-olive: #4f4631;
+  --color-swatch-teal: #314f4a;
+  --color-swatch-navy: #31344f;
+  --color-swatch-green: #00c12b;
+  --color-swatch-red: #f50606;
+  --color-swatch-yellow: #f5dd06;
+  --color-swatch-orange: #f57906;
+  --color-swatch-cyan: #06caf5;
+  --color-swatch-blue: #063af5;
+  --color-swatch-purple: #7d06f5;
+  --color-swatch-pink: #f506a4;
+
+  // Платёжные значки
+  --color-payment-border: #d6dce5;
+  --color-payment-visa: #1434cb;
+  --color-payment-mastercard: #f79e1b;
+  --color-payment-paypal: #179bd7;
+  --color-payment-apple-pay: #000008;
+  --color-payment-google-pay: #e94235;
+
+  // Цвета теней
+  --color-shadow: rgb(0 0 0 / 25%);
+  --color-shadow-payment: rgb(183 183 183 / 8%);
+
+  --container-width: #{fluid($container-desktop-width, $container-mobile-width)};
+  --container-padding-x: 16px;
+
+  --transition-duration: 0.2s;
+
+  --border: 1px solid var(--color-black-10);
+}

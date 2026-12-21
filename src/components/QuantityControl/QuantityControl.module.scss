@@ -1,0 +1,37 @@
+@use '../../styles/helpers' as *;
+
+.quantityControl {
+  display: flex;
+  align-items: center;
+  border-radius: rem(60);
+  background-color: var(--color-background-muted);
+}
+
+.quantityButton {
+  display: grid;
+  place-items: center;
+  position: relative;
+  width: rem(60);
+  height: rem(52);
+  border: none;
+  font-size: rem(30);
+  cursor: pointer;
+
+  @include mobile {
+    width: rem(40);
+    height: rem(40);
+  }
+
+  &:disabled {
+    @include disabled;
+  }
+}
+
+.quantity {
+  min-width: rem(50);
+  text-align: center;
+
+  @include mobile {
+    min-width: rem(35);
+  }
+}

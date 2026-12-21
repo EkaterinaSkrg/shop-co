@@ -1,0 +1,39 @@
+@use '../../styles/helpers' as *;
+
+.tabsNavigation {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-bottom: var(--border);
+  margin-bottom: rem(24);
+
+  @include mobile {
+    margin-bottom: rem(20);
+  }
+}
+
+.navButton {
+  padding-bottom: rem(24);
+  @include fluid-text(20, 16);
+
+  color: var(--color-black-60);
+
+  @include mobile {
+    padding-bottom: rem(20);
+  }
+}
+
+.description {
+  padding-block: fluid(24, 20);
+  @include fluid-text(22, 18);
+  line-height: 150%;
+}
+
+.serviceItem {
+  font-weight: 600;
+}
+
+.active {
+  color: var(--color-black);
+  font-weight: 500;
+  border-bottom: 2px solid var(--color-black);
+}

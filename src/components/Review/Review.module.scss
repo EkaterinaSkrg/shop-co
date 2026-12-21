@@ -1,0 +1,22 @@
+@use '../../styles/helpers' as *;
+
+.card {
+  height: 100%;
+  border: var(--border);
+  border-radius: rem(20);
+  padding: fluid(28, 24);
+  display: grid;
+  gap: fluid(15, 10);
+}
+
+.name {
+  @include fluid-text(22, 18);
+
+  font-weight: 700;
+}
+
+.text {
+  @include fluid-text(20, 16);
+
+  color: var(--color-black-60);
+}

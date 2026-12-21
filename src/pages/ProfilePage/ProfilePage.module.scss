@@ -1,0 +1,22 @@
+@use '../../styles/helpers' as *;
+
+.page {
+  padding-bottom: fluid(80, 40);
+}
+
+.greeting {
+  @include fluid-text(30, 24);
+
+  padding-block: fluid(16, 10);
+  color: var(--color-black-60);
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: rem(20);
+
+  @include mobile {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

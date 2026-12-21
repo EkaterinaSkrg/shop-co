@@ -1,0 +1,18 @@
+@use '../../styles/helpers' as *;
+
+.searchForm {
+  min-width: 0;
+}
+
+.searchInput {
+  width: 100%;
+  min-width: 0;
+  background-image: url('../../assets/icons/search.svg');
+  background-repeat: no-repeat;
+  background-position: left 16px center;
+  background-size: 20px 20px;
+  padding: rem(12) rem(12) rem(12) rem(52);
+  background-color: var(--color-background-muted);
+  border: none;
+  border-radius: rem(62);
+}

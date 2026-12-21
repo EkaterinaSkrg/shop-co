@@ -1,0 +1,210 @@
+@use '../../styles/helpers' as *;
+
+.filters {
+  max-height: calc(100dvh - rem(20));
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 295px;
+  align-self: flex-start;
+  position: sticky;
+  top: rem(10);
+  padding: rem(16) rem(20);
+  border: var(--border);
+  border-radius: rem(20);
+
+  @include tablet {
+    display: none;
+  }
+
+  @include tablet {
+    min-height: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: rem(12);
+  margin-bottom: rem(16);
+}
+
+.closeButton {
+  display: none;
+
+  @include tablet {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: rem(44);
+    height: rem(44);
+  }
+}
+
+.title {
+  font-family: Satoshi, sans-serif;
+  font-size: rem(22);
+  font-weight: 700;
+}
+
+.form {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: rem(20);
+}
+
+.form > button {
+  flex-shrink: 0;
+}
+
+.filterGroups {
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-width: none;
+
+  display: flex;
+  flex-direction: column;
+  gap: rem(16);
+}
+
+.accordion {
+  padding-top: rem(16);
+  border-top: var(--border);
+}
+
+.accordion > .accordionSummary > svg {
+  transform: rotate(180deg);
+  transition: transform 0.2s ease;
+}
+
+.accordion[open] > .accordionSummary > svg {
+  transform: rotate(0deg);
+}
+
+.accordionSummary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: rem(18);
+  margin-bottom: rem(16);
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: rem(16);
+  border: none;
+  color: var(--color-black-60);
+  font-size: rem(16);
+}
+
+.checkbox {
+  @include visually-hidden;
+}
+
+.option {
+  transition: none;
+
+  &:has(input:checked) {
+    color: var(--color-black);
+    font-weight: 500;
+  }
+
+  &:has(input:focus-visible) {
+    @include focus-visible;
+  }
+}
+
+.rangeLabels {
+  display: flex;
+  justify-content: space-between;
+}
+
+.rangeSlider {
+  position: relative;
+  height: 32px;
+  margin-bottom: rem(10);
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset-inline: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 4px;
+    border-radius: 999px;
+    background: #c4c4c4;
+  }
+}
+
+.rangeInput {
+  appearance: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background: transparent;
+  pointer-events: none;
+
+  &::-webkit-slider-thumb {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 0;
+    border-radius: 50%;
+    background: #222;
+    pointer-events: auto;
+    cursor: grab;
+  }
+
+  &::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border: 0;
+    border-radius: 50%;
+    background: #222;
+    pointer-events: auto;
+    cursor: grab;
+  }
+
+  &::-moz-range-track {
+    background: transparent;
+  }
+
+  &:focus-visible {
+    @include focus-visible;
+  }
+}
+
+.range {
+  border: none;
+}
+
+.priceValue {
+  position: absolute;
+  font-size: rem(14);
+  transform: translateX(-50%);
+  bottom: rem(30);
+
+  @include mobile {
+    font-size: rem(12);
+  }
+}
+
+.priceValueBelow {
+  bottom: auto;
+  top: 100%;
+}
+
+.option,
+.accordionSummary {
+  cursor: pointer;
+}

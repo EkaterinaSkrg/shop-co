@@ -1,0 +1,119 @@
+@use '../../styles/helpers' as *;
+
+.promo {
+  background-color: var(--color-black);
+}
+
+.closePromo {
+  display: none;
+}
+
+.promoInner {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) 24px;
+  align-items: center;
+  gap: rem(12);
+  padding-block: rem(10);
+}
+
+.promoInfo {
+  grid-column: 2;
+  font-size: 14px;
+  margin: 0;
+  text-align: center;
+  color: var(--color-white);
+
+  @include mobile {
+    font-size: 12px;
+  }
+}
+
+.promoLink {
+  padding-left: rem(5);
+  font-size: 16px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+
+  @include mobile {
+    font-size: 14px;
+  }
+
+  @include mobile-s {
+    display: block;
+  }
+}
+
+.closeIcon {
+  grid-column: 3;
+  justify-self: end;
+}
+
+.logo {
+  @include mobile-s {
+    width: 126px;
+    height: 18px;
+  }
+}
+
+.body {
+  padding-block: rem(24);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: rem(40);
+
+  @include mobile {
+    justify-content: flex-start;
+    gap: rem(16);
+  }
+}
+
+.menu {
+  display: flex;
+  gap: rem(24);
+
+  @include mobile {
+    display: none;
+  }
+}
+
+.burgerButton {
+  display: none;
+
+  @include mobile {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: rem(24);
+    height: rem(24);
+  }
+}
+
+.searchButton {
+  display: none;
+
+  @include tablet {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: rem(14);
+
+  @include mobile {
+    margin-left: auto;
+  }
+}
+
+.search {
+  flex: 1;
+
+  @include tablet {
+    display: none;
+  }
+}

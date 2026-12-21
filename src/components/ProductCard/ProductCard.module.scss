@@ -1,0 +1,32 @@
+@use '../../styles/helpers' as *;
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: fluid(16, 10);
+}
+
+.img {
+  object-position: center;
+  object-fit: contain;
+  border-radius: fluid(20, 13);
+  background-color: var(--color-background-product);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: fluid(8, 4);
+}
+
+.name {
+  @include fluid-text(20, 16);
+
+  font-family: 'Satoshi', sans-serif;
+}
+
+.price {
+  @include fluid-text(24, 20);
+
+  font-weight: 700;
+}

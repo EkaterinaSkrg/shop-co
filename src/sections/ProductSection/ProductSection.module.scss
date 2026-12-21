@@ -1,0 +1,57 @@
+@use '../../styles/helpers' as *;
+
+.section {
+  padding-block: fluid(70, 50);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  & + & {
+    border-top: var(--border);
+  }
+}
+
+.title {
+  margin-bottom: fluid(55, 32);
+}
+
+.list {
+  align-self: stretch;
+  min-width: 0;
+  display: flex;
+  gap: rem(20);
+  margin-bottom: fluid(36, 24);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  margin-inline: calc(-1 * var(--container-padding-x));
+  padding-inline: var(--container-padding-x);
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  @include mobile {
+    gap: rem(16);
+  }
+}
+
+.item {
+  flex: 0 0 fluid(295, 198);
+  min-width: 0;
+}
+
+.button {
+  padding: rem(15) rem(80);
+  border: var(--border);
+  border-radius: rem(62);
+  font-size: rem(16);
+
+  @include mobile {
+    font-size: rem(14);
+  }
+}
+
+.message {
+  font-size: rem(20);
+}

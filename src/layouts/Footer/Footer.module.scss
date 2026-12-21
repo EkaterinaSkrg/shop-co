@@ -1,0 +1,93 @@
+@use '../../styles/helpers' as *;
+
+.footer {
+  padding-block: rem(140) rem(25);
+  background-color: var(--color-background-muted);
+
+  @include mobile {
+    padding-block: rem(190) rem(16);
+  }
+}
+
+.body {
+  padding-bottom: fluid(50, 40);
+  border-bottom: var(--border);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  gap: rem(100);
+
+  @include tablet {
+    grid-template-columns: 1fr;
+    gap: rem(30);
+  }
+}
+
+.logo {
+  margin-bottom: fluid(25, 14);
+}
+
+.description {
+  margin-bottom: fluid(35, 20);
+  font-size: rem(14);
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--color-black-60);
+}
+
+.socials {
+  display: flex;
+  gap: rem(12);
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  @include mobile {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: rem(24);
+  }
+}
+
+.menuColumn {
+  display: grid;
+  align-content: start;
+  gap: fluid(26, 16);
+  font-size: rem(16);
+
+  @include mobile {
+    font-size: rem(14);
+  }
+}
+.titleColumn {
+  font-weight: 500;
+  letter-spacing: 0.19em;
+}
+
+.menuList {
+  display: grid;
+  gap: fluid(18, 12);
+  color: var(--color-black-60);
+}
+
+.extra {
+  padding-top: fluid(25, 16);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  @include mobile {
+    flex-direction: column;
+    gap: rem(16);
+  }
+}
+
+.paymentMethods {
+  display: flex;
+  gap: rem(12);
+}
+
+.paymentMethod {
+  width: rem(46);
+  height: auto;
+}

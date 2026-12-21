@@ -1,0 +1,23 @@
+@use '../../styles/helpers' as *;
+
+.brands {
+  background-color: var(--color-black);
+  padding-block: rem(40);
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-around;
+  gap: rem(25) rem(22);
+}
+
+.item {
+  display: block;
+}
+
+.logo {
+  height: fluid(33, 22);
+  width: auto;
+}
